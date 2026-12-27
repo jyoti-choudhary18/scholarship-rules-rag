@@ -1,0 +1,114 @@
+{
+  "test_questions": {
+    "answerable": 34,
+    "unanswerable": 12
+  },
+  "search": {
+    "Keywords (BM25)": {
+      "hit@1": 0.529,
+      "hit@3": 0.765,
+      "mrr@10": 0.646
+    },
+    "Word vectors": {
+      "hit@1": 0.294,
+      "hit@3": 0.529,
+      "mrr@10": 0.422
+    },
+    "Hybrid": {
+      "hit@1": 0.618,
+      "hit@3": 0.706,
+      "mrr@10": 0.683
+    },
+    "Hybrid + scheme filter": {
+      "hit@1": 0.647,
+      "hit@3": 0.853,
+      "mrr@10": 0.762
+    },
+    "Hybrid + filter + student words": {
+      "hit@1": 0.735,
+      "hit@3": 0.912,
+      "mrr@10": 0.827
+    }
+  },
+  "answers": {
+    "correct": "20/34",
+    "refused": "11/12"
+  },
+  "mistakes": [
+    {
+      "question": "Which papers should I keep ready for Pragati?",
+      "expected": "marksheets",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "What is the monthly amount for boys in PMSS?",
+      "expected": "2,500",
+      "answer": "Prime Minister's Scholarship Scheme (KSB): There are 5,500 scholarships each year, split equally into 2,750 for boys and 2,750 for girls. [1]"
+    },
+    {
+      "question": "For how many years will I receive PMSS?",
+      "expected": "2 to 5 years",
+      "answer": "Prime Minister's Scholarship Scheme (KSB): Girls receive Rs 3,000 a month, which is Rs 36,000 a year. Boys receive Rs 2,500 a month, which is Rs 30,000 a year. [1]"
+    },
+    {
+      "question": "When is the last date to submit the PMSS form?",
+      "expected": "30 November",
+      "answer": "Prime Minister's Scholarship Scheme (KSB): A renewal form and a bonafide certificate are needed every year. The student must score at least 50% in each year or semester and pass every subject in the first attempt. [1]"
+    },
+    {
+      "question": "Can I hold a state scholarship together with PMSS?",
+      "expected": "does not exceed",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "Can I switch my branch and still keep PMSS?",
+      "expected": "stream",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "How long is the Reliance aptitude exam?",
+      "expected": "60 minutes",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "How does Reliance choose the winners?",
+      "expected": "aptitude test",
+      "answer": "Reliance Foundation Undergraduate Scholarship: The scholarship pays up to Rs 2 lakh over the whole degree, as yearly grants. [1]"
+    },
+    {
+      "question": "What do I have to do every year to keep the Reliance scholarship?",
+      "expected": "promoted",
+      "answer": "Reliance Foundation Undergraduate Scholarship: The applicant must be an Indian citizen living in India and be enrolled in the first year of a regular, full-time degree of three or more years. Any stream is accepted. Students in the second year or above cannot apply. [1]"
+    },
+    {
+      "question": "Can distance learning students get CSSS?",
+      "expected": "not covered",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "How much will I get from CSSS during post graduation?",
+      "expected": "20,000",
+      "answer": "I could not find this in the scholarship documents."
+    },
+    {
+      "question": "Where can I check whether my CSSS payment has come?",
+      "expected": "PFMS",
+      "answer": "PM-USP Central Sector Scheme of Scholarship: The student must be above the 80th percentile in their stream of the Class 12 board exam and be starting a regular degree course. Diploma, distance and correspondence courses are not covered. [1]"
+    },
+    {
+      "question": "What marks do I need every year to continue CSSS?",
+      "expected": "50%",
+      "answer": "PM-USP Central Sector Scheme of Scholarship: The scholarship can continue after a change of college or course if the new course and institution have a valid AISHE code. [1]"
+    },
+    {
+      "question": "Is an income certificate needed again when renewing CSSS?",
+      "expected": "only for a fresh",
+      "answer": "PM-USP Central Sector Scheme of Scholarship: A fresh application needs the Class 12 marksheet and an income certificate, plus caste and disability certificates where they apply. A renewal needs the previous year's marksheet. [1]"
+    },
+    {
+      "question": "Can I use PMSS for a home loan?",
+      "expected": "refusal",
+      "answer": "Prime Minister's Scholarship Scheme (KSB): First professional degrees such as BE, B.Tech, MBBS, BDS, B.Ed, BBA, BCA and B.Pharm are covered. Master's degrees are not covered, except MBA and MCA. A student can use PMSS for one course only. [1]"
+    }
+  ]
+}

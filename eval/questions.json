@@ -1,0 +1,772 @@
+[
+ {
+  "id": 1,
+  "split": "tune",
+  "question": "How much money does Pragati give each year?",
+  "section": "pragati#Amount and duration",
+  "fact": "50,000"
+ },
+ {
+  "id": 2,
+  "split": "tune",
+  "question": "What is the family income limit for Pragati?",
+  "section": "pragati#Family rules and income limit",
+  "fact": "8 lakh"
+ },
+ {
+  "id": 3,
+  "split": "tune",
+  "question": "Can three sisters all get the Pragati scholarship?",
+  "section": "pragati#Family rules and income limit",
+  "fact": "two girls"
+ },
+ {
+  "id": 4,
+  "split": "tune",
+  "question": "Can boys apply for Pragati?",
+  "section": "pragati#Who can apply",
+  "fact": "girls only"
+ },
+ {
+  "id": 5,
+  "split": "tune",
+  "question": "Does Pragati pay for hostel charges?",
+  "section": "pragati#What the money covers",
+  "fact": "hostel"
+ },
+ {
+  "id": 6,
+  "split": "tune",
+  "question": "I took a drop of one year after class 12, is that gap allowed in Pragati?",
+  "section": "pragati#Gap year",
+  "fact": "two years"
+ },
+ {
+  "id": 7,
+  "split": "tune",
+  "question": "What happens to my Pragati scholarship if I fail a year?",
+  "section": "pragati#Failing a year",
+  "fact": "loses"
+ },
+ {
+  "id": 8,
+  "split": "tune",
+  "question": "Can I take another scholarship along with Pragati?",
+  "section": "pragati#Other scholarships",
+  "fact": "refund"
+ },
+ {
+  "id": 9,
+  "split": "tune",
+  "question": "How are ties broken in the Pragati merit list?",
+  "section": "pragati#Selection and tie-breaking",
+  "fact": "Class 10"
+ },
+ {
+  "id": 10,
+  "split": "tune",
+  "question": "How many Pragati degree scholarships are there?",
+  "section": "pragati#Number of scholarships",
+  "fact": "5,000"
+ },
+ {
+  "id": 11,
+  "split": "tune",
+  "question": "Is a joint bank account accepted for Pragati?",
+  "section": "pragati#Payment and bank account",
+  "fact": "not accepted"
+ },
+ {
+  "id": 12,
+  "split": "tune",
+  "question": "How do I renew Pragati?",
+  "section": "pragati#Renewal",
+  "fact": "National Scholarship Portal"
+ },
+ {
+  "id": 13,
+  "split": "tune",
+  "question": "How long does Pragati last for lateral entry students?",
+  "section": "pragati#Amount and duration",
+  "fact": "3 years"
+ },
+ {
+  "id": 14,
+  "split": "tune",
+  "question": "Who is eligible for PMSS?",
+  "section": "pmss#Who can apply",
+  "fact": "ex-servicemen"
+ },
+ {
+  "id": 15,
+  "split": "tune",
+  "question": "What percentage do I need for PMSS?",
+  "section": "pmss#Minimum marks",
+  "fact": "60%"
+ },
+ {
+  "id": 16,
+  "split": "tune",
+  "question": "How much do girls receive every month under PMSS?",
+  "section": "pmss#Amount",
+  "fact": "3,000"
+ },
+ {
+  "id": 17,
+  "split": "tune",
+  "question": "How many PMSS scholarships are given in a year?",
+  "section": "pmss#Number of scholarships",
+  "fact": "5,500"
+ },
+ {
+  "id": 18,
+  "split": "tune",
+  "question": "Is M.Tech covered under PMSS?",
+  "section": "pmss#Eligible courses",
+  "fact": "Master's"
+ },
+ {
+  "id": 19,
+  "split": "tune",
+  "question": "What marks are needed to renew PMSS?",
+  "section": "pmss#Renewal",
+  "fact": "50%"
+ },
+ {
+  "id": 20,
+  "split": "tune",
+  "question": "Will PMSS stop if I get a backlog in one subject?",
+  "section": "pmss#Failing a subject",
+  "fact": "stops"
+ },
+ {
+  "id": 21,
+  "split": "tune",
+  "question": "Can I change my college while getting PMSS?",
+  "section": "pmss#Changing college or course",
+  "fact": "allowed"
+ },
+ {
+  "id": 22,
+  "split": "tune",
+  "question": "Is there an age limit for sons in PMSS?",
+  "section": "pmss#Age limits",
+  "fact": "25"
+ },
+ {
+  "id": 23,
+  "split": "tune",
+  "question": "Can two brothers both get PMSS?",
+  "section": "pmss#Siblings",
+  "fact": "two children"
+ },
+ {
+  "id": 24,
+  "split": "tune",
+  "question": "Who gets first priority in PMSS selection?",
+  "section": "pmss#Priority order for selection",
+  "fact": "killed in action"
+ },
+ {
+  "id": 25,
+  "split": "tune",
+  "question": "Are children of paramilitary personnel eligible for PMSS?",
+  "section": "pmss#Who can apply",
+  "fact": "not eligible"
+ },
+ {
+  "id": 26,
+  "split": "tune",
+  "question": "What is the PMSS helpline number?",
+  "section": "pmss#Helpline",
+  "fact": "011-20862449"
+ },
+ {
+  "id": 27,
+  "split": "tune",
+  "question": "What is the income limit for the Reliance scholarship?",
+  "section": "reliance_ug#Income limit",
+  "fact": "15 lakh"
+ },
+ {
+  "id": 28,
+  "split": "tune",
+  "question": "How much does Reliance Foundation pay in total?",
+  "section": "reliance_ug#Amount",
+  "fact": "2 lakh"
+ },
+ {
+  "id": 29,
+  "split": "tune",
+  "question": "How many questions are in the Reliance aptitude test?",
+  "section": "reliance_ug#Aptitude test",
+  "fact": "60 multiple-choice"
+ },
+ {
+  "id": 30,
+  "split": "tune",
+  "question": "Can I reschedule the Reliance test?",
+  "section": "reliance_ug#Test languages and rescheduling",
+  "fact": "once"
+ },
+ {
+  "id": 31,
+  "split": "tune",
+  "question": "Is the Reliance test available in Hindi?",
+  "section": "reliance_ug#Test languages and rescheduling",
+  "fact": "Hindi"
+ },
+ {
+  "id": 32,
+  "split": "tune",
+  "question": "I made an error in my Reliance form, can I fix it?",
+  "section": "reliance_ug#Correcting a mistake",
+  "fact": "once"
+ },
+ {
+  "id": 33,
+  "split": "tune",
+  "question": "Can diploma holders apply for the Reliance scholarship?",
+  "section": "reliance_ug#Diploma students",
+  "fact": "not eligible unless"
+ },
+ {
+  "id": 34,
+  "split": "tune",
+  "question": "Can I buy a laptop with the Reliance scholarship?",
+  "section": "reliance_ug#What the money covers",
+  "fact": "laptop"
+ },
+ {
+  "id": 35,
+  "split": "tune",
+  "question": "Is PAN needed for Reliance?",
+  "section": "reliance_ug#Payment and bank account",
+  "fact": "PAN is compulsory"
+ },
+ {
+  "id": 36,
+  "split": "tune",
+  "question": "Can I do a job while on the Reliance scholarship?",
+  "section": "reliance_ug#Working while studying",
+  "fact": "allowed to work"
+ },
+ {
+  "id": 37,
+  "split": "tune",
+  "question": "What was the last date for Reliance 2026-27?",
+  "section": "reliance_ug#Deadline",
+  "fact": "5 October"
+ },
+ {
+  "id": 38,
+  "split": "tune",
+  "question": "How much does CSSS pay B.Tech students?",
+  "section": "csss#Amount",
+  "fact": "20,000"
+ },
+ {
+  "id": 39,
+  "split": "tune",
+  "question": "What is the family income limit for the central sector scholarship?",
+  "section": "csss#Income limit",
+  "fact": "4.5 lakh"
+ },
+ {
+  "id": 40,
+  "split": "tune",
+  "question": "What attendance is required for CSSS renewal?",
+  "section": "csss#Renewal",
+  "fact": "75%"
+ },
+ {
+  "id": 41,
+  "split": "tune",
+  "question": "What percentile is needed for CSSS?",
+  "section": "csss#Who can apply",
+  "fact": "80th"
+ },
+ {
+  "id": 42,
+  "split": "tune",
+  "question": "I forgot to renew CSSS this year, what now?",
+  "section": "csss#Missing the renewal deadline",
+  "fact": "next year"
+ },
+ {
+  "id": 43,
+  "split": "tune",
+  "question": "How many CSSS seats are kept for girls?",
+  "section": "csss#Number of scholarships",
+  "fact": "50%"
+ },
+ {
+  "id": 44,
+  "split": "tune",
+  "question": "Can CSSS be cancelled for ragging?",
+  "section": "csss#Losing the scholarship",
+  "fact": "ragging"
+ },
+ {
+  "id": 45,
+  "split": "tune",
+  "question": "Do I have to pay a fee to apply for CSSS?",
+  "section": "csss#Application fee",
+  "fact": "no application fee"
+ },
+ {
+  "id": 46,
+  "split": "tune",
+  "question": "What is the difference between a defective and a rejected CSSS application?",
+  "section": "csss#Defective and rejected applications",
+  "fact": "corrected"
+ },
+ {
+  "id": 47,
+  "split": "tune",
+  "question": "What reservation do OBC students have in CSSS?",
+  "section": "csss#Reservation",
+  "fact": "27%"
+ },
+ {
+  "id": 48,
+  "split": "tune",
+  "question": "Can I edit my CSSS form after submitting it?",
+  "section": "csss#Editing or withdrawing an application",
+  "fact": "defective"
+ },
+ {
+  "id": 49,
+  "split": "tune",
+  "question": "What is the capital of France?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 50,
+  "split": "tune",
+  "question": "How much does the INSPIRE scholarship pay?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 51,
+  "split": "tune",
+  "question": "Who won the cricket world cup?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 52,
+  "split": "tune",
+  "question": "What is the Pragati interview dress code?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 53,
+  "split": "tune",
+  "question": "Does PMSS provide free train tickets?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 54,
+  "split": "tune",
+  "question": "What is the phone number of my college principal?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 55,
+  "split": "tune",
+  "question": "Does Reliance Foundation offer health insurance to scholars?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 56,
+  "split": "tune",
+  "question": "How do I get an education loan from SBI?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 57,
+  "split": "tune",
+  "question": "Which laptop brand is best for coding?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 58,
+  "split": "tune",
+  "question": "Does CSSS include a mentor for each student?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 59,
+  "split": "tune",
+  "question": "Can Pragati help me get a job at Google?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 60,
+  "split": "tune",
+  "question": "What is the JEE Main cutoff for NIT Trichy?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 61,
+  "split": "tune",
+  "question": "How do I apply for a passport?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 62,
+  "split": "tune",
+  "question": "Will PMSS pay for my wedding?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 63,
+  "split": "tune",
+  "question": "What books should I read for GATE?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 64,
+  "split": "tune",
+  "question": "Does CSSS give free coaching for UPSC?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 65,
+  "split": "test",
+  "question": "Our family earns 9 lakh a year, can I still get Pragati?",
+  "section": "pragati#Family rules and income limit",
+  "fact": "8 lakh"
+ },
+ {
+  "id": 66,
+  "split": "test",
+  "question": "Which papers should I keep ready for Pragati?",
+  "section": "pragati#Documents",
+  "fact": "marksheets"
+ },
+ {
+  "id": 67,
+  "split": "test",
+  "question": "Will Pragati cover the cost of a computer?",
+  "section": "pragati#What the money covers",
+  "fact": "computer"
+ },
+ {
+  "id": 68,
+  "split": "test",
+  "question": "I am in third year of B.Tech, can I apply for Pragati?",
+  "section": "pragati#Who can apply",
+  "fact": "third year cannot"
+ },
+ {
+  "id": 69,
+  "split": "test",
+  "question": "How is CGPA changed into percentage for Pragati?",
+  "section": "pragati#Selection and tie-breaking",
+  "fact": "9.5"
+ },
+ {
+  "id": 70,
+  "split": "test",
+  "question": "Does the Pragati money come directly to my account?",
+  "section": "pragati#Payment and bank account",
+  "fact": "Direct Benefit Transfer"
+ },
+ {
+  "id": 71,
+  "split": "test",
+  "question": "I get a stipend from an internship, can I keep Pragati?",
+  "section": "pragati#Other scholarships",
+  "fact": "give up"
+ },
+ {
+  "id": 72,
+  "split": "test",
+  "question": "My father is a civilian, can I apply for PMSS?",
+  "section": "pmss#Who can apply",
+  "fact": "not eligible"
+ },
+ {
+  "id": 73,
+  "split": "test",
+  "question": "What is the monthly amount for boys in PMSS?",
+  "section": "pmss#Amount",
+  "fact": "2,500"
+ },
+ {
+  "id": 74,
+  "split": "test",
+  "question": "For how many years will I receive PMSS?",
+  "section": "pmss#Duration",
+  "fact": "2 to 5 years"
+ },
+ {
+  "id": 75,
+  "split": "test",
+  "question": "Can I study abroad with PMSS?",
+  "section": "pmss#Eligible courses",
+  "fact": "not allowed"
+ },
+ {
+  "id": 76,
+  "split": "test",
+  "question": "Is MBA included in PMSS?",
+  "section": "pmss#Eligible courses",
+  "fact": "MBA"
+ },
+ {
+  "id": 77,
+  "split": "test",
+  "question": "Which documents are uploaded for PMSS?",
+  "section": "pmss#Documents",
+  "fact": "bonafide certificate"
+ },
+ {
+  "id": 78,
+  "split": "test",
+  "question": "When is the last date to submit the PMSS form?",
+  "section": "pmss#Deadline and how to apply",
+  "fact": "30 November"
+ },
+ {
+  "id": 79,
+  "split": "test",
+  "question": "Can I hold a state scholarship together with PMSS?",
+  "section": "pmss#Other scholarships",
+  "fact": "does not exceed"
+ },
+ {
+  "id": 80,
+  "split": "test",
+  "question": "Can a married daughter get PMSS?",
+  "section": "pmss#Age limits",
+  "fact": "until marriage"
+ },
+ {
+  "id": 81,
+  "split": "test",
+  "question": "Can I switch my branch and still keep PMSS?",
+  "section": "pmss#Changing college or course",
+  "fact": "stream"
+ },
+ {
+  "id": 82,
+  "split": "test",
+  "question": "What is the minimum class 12 score for Reliance?",
+  "section": "reliance_ug#Minimum marks",
+  "fact": "60%"
+ },
+ {
+  "id": 83,
+  "split": "test",
+  "question": "How long is the Reliance aptitude exam?",
+  "section": "reliance_ug#Aptitude test",
+  "fact": "60 minutes"
+ },
+ {
+  "id": 84,
+  "split": "test",
+  "question": "I am in second year, can I apply to Reliance?",
+  "section": "reliance_ug#Who can apply",
+  "fact": "cannot apply"
+ },
+ {
+  "id": 85,
+  "split": "test",
+  "question": "Do I have to submit bills to Reliance for what I bought?",
+  "section": "reliance_ug#What the money covers",
+  "fact": "Bills are not required"
+ },
+ {
+  "id": 86,
+  "split": "test",
+  "question": "How does Reliance choose the winners?",
+  "section": "reliance_ug#Selection",
+  "fact": "aptitude test"
+ },
+ {
+  "id": 87,
+  "split": "test",
+  "question": "I am 17, which bank account should I give to Reliance?",
+  "section": "reliance_ug#Payment and bank account",
+  "fact": "joint account"
+ },
+ {
+  "id": 88,
+  "split": "test",
+  "question": "What do I have to do every year to keep the Reliance scholarship?",
+  "section": "reliance_ug#Renewal",
+  "fact": "promoted"
+ },
+ {
+  "id": 89,
+  "split": "test",
+  "question": "How can I contact Reliance about the scholarship?",
+  "section": "reliance_ug#Contact",
+  "fact": "7977"
+ },
+ {
+  "id": 90,
+  "split": "test",
+  "question": "Can distance learning students get CSSS?",
+  "section": "csss#Who can apply",
+  "fact": "not covered"
+ },
+ {
+  "id": 91,
+  "split": "test",
+  "question": "How much will I get from CSSS during post graduation?",
+  "section": "csss#Amount",
+  "fact": "20,000"
+ },
+ {
+  "id": 92,
+  "split": "test",
+  "question": "Can I get CSSS along with my state scholarship?",
+  "section": "csss#Other scholarships",
+  "fact": "cannot hold"
+ },
+ {
+  "id": 93,
+  "split": "test",
+  "question": "I want to move to a different college, will CSSS continue?",
+  "section": "csss#Changing college or course",
+  "fact": "AISHE"
+ },
+ {
+  "id": 94,
+  "split": "test",
+  "question": "Where can I check whether my CSSS payment has come?",
+  "section": "csss#Payment and bank account",
+  "fact": "PFMS"
+ },
+ {
+  "id": 95,
+  "split": "test",
+  "question": "What marks do I need every year to continue CSSS?",
+  "section": "csss#Renewal",
+  "fact": "50%"
+ },
+ {
+  "id": 96,
+  "split": "test",
+  "question": "How can I withdraw my CSSS application?",
+  "section": "csss#Editing or withdrawing an application",
+  "fact": "withdrawn"
+ },
+ {
+  "id": 97,
+  "split": "test",
+  "question": "Is an income certificate needed again when renewing CSSS?",
+  "section": "csss#Income limit",
+  "fact": "only for a fresh"
+ },
+ {
+  "id": 98,
+  "split": "test",
+  "question": "Which scholarship needs an aptitude test?",
+  "section": "reliance_ug#Aptitude test",
+  "fact": "aptitude test"
+ },
+ {
+  "id": 99,
+  "split": "test",
+  "question": "Who is the prime minister of Japan?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 100,
+  "split": "test",
+  "question": "Does Pragati give a free bus pass?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 101,
+  "split": "test",
+  "question": "What is the amount of the Vidyasaarathi scholarship?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 102,
+  "split": "test",
+  "question": "Does Reliance Foundation provide hostel rooms?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 103,
+  "split": "test",
+  "question": "What is the salary of a software engineer?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 104,
+  "split": "test",
+  "question": "Can PMSS help me join the army?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 105,
+  "split": "test",
+  "question": "What is the syllabus for GATE computer science?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 106,
+  "split": "test",
+  "question": "How do I open a demat account?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 107,
+  "split": "test",
+  "question": "Does CSSS pay for foreign trips?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 108,
+  "split": "test",
+  "question": "Which college is best for AI in Delhi?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 109,
+  "split": "test",
+  "question": "What time does the Pragati office open?",
+  "section": null,
+  "fact": null
+ },
+ {
+  "id": 110,
+  "split": "test",
+  "question": "Can I use PMSS for a home loan?",
+  "section": null,
+  "fact": null
+ }
+]
